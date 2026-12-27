@@ -10,7 +10,7 @@ A hands-on learning repository for **Hands-On Machine Learning with Scikit-Learn
 | --- | --- | --- |
 | 2 | [End-to-End Machine Learning Project](02_end_to_end_machine_learning_project.ipynb) | California housing price regression, data exploration, preprocessing, feature engineering, pipelines, model selection and tuning |
 | 3 | [Classification](03_classification.ipynb) | MNIST digit classification, cross-validation, confusion matrices, precision, recall, F1, decision thresholds and ROC curves |
-| 4 | [Training Models — Practice](Chapter_4_Practice.ipynb) | Synthetic linear regression, least squares, batch gradient descent, stochastic gradient descent with a decaying learning rate, `SGDRegressor`, polynomial regression, five-fold RMSE learning curves, and Ridge (L2 regularization) practice |
+| 4 | [Training Models — Practice](Chapter_4_Practice.ipynb) | Synthetic linear regression, least squares, batch gradient descent, stochastic gradient descent with a decaying learning rate, `SGDRegressor`, polynomial regression, five-fold RMSE learning curves, Ridge (L2), Lasso (L1), Elastic Net (L1/L2), best-validation-model checkpointing with `partial_fit`, and binary logistic regression on Iris (probabilities and decision boundaries) |
 
 ## Featured exercise: MNIST digit-5 classification
 
@@ -43,8 +43,8 @@ These are saved textbook-based experiment outputs, not a fresh benchmark or resu
 ## Skills covered
 
 - **Data preparation:** train/test splitting, missing-value handling, categorical encoding, feature scaling and custom transformers.
-- **Model training:** linear and polynomial regression (normal equation, least squares and gradient descent), Ridge regression and L2-regularized SGD exercises, SGD classification, decision trees and random forests.
-- **Evaluation:** cross-validation, regression error, training/validation RMSE learning curves, confusion matrices, precision/recall, F1 and ROC AUC.
+- **Model training:** linear and polynomial regression (normal equation, least squares and gradient descent), Ridge, Lasso and Elastic Net regularization, L2-regularized SGD exercises, validation-based model checkpointing, logistic regression, SGD classification, decision trees and random forests.
+- **Evaluation:** cross-validation, regression error, training/validation RMSE learning curves, validation-based epoch selection, class probabilities and decision boundaries, confusion matrices, precision/recall, F1 and ROC AUC.
 - **ML workflows:** scikit-learn pipelines, hyperparameter search, error analysis and model persistence.
 
 ## Getting started

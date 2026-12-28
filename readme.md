@@ -11,6 +11,9 @@ A hands-on learning repository for **Hands-On Machine Learning with Scikit-Learn
 | 2 | [End-to-End Machine Learning Project](02_end_to_end_machine_learning_project.ipynb) | California housing price regression, data exploration, preprocessing, feature engineering, pipelines, model selection and tuning |
 | 3 | [Classification](03_classification.ipynb) | MNIST digit classification, cross-validation, confusion matrices, precision, recall, F1, decision thresholds and ROC curves |
 | 4 | [Training Models — Practice](Chapter_4_Practice.ipynb) | Synthetic linear regression, least squares, batch gradient descent, stochastic gradient descent with a decaying learning rate, `SGDRegressor`, polynomial regression, five-fold RMSE learning curves, Ridge (L2), Lasso (L1), Elastic Net (L1/L2), best-validation-model checkpointing with `partial_fit`, and binary logistic regression on Iris (probabilities and decision boundaries) |
+| 5 | [Decision Trees — Practice](Chapter_5_Practice.ipynb) | Iris decision tree classification, Graphviz visualization, decision boundaries, class probabilities, Gini impurity and tree internals, `min_samples_leaf` regularization on synthetic moons, quadratic tree regression, and a standardized PCA feature-rotation pipeline |
+
+**Chapter 5 saved example:** On a separately generated 1,000-sample moons dataset (noise 0.2, both training and evaluation generators use `random_state=42`), the unrestricted tree scored 90.1% accuracy and the tree with `min_samples_leaf=5` scored 91.8%. The trees trained on 150 generated samples; this is an illustrative comparison, not an independent benchmark.
 
 ## Featured exercise: MNIST digit-5 classification
 
@@ -43,8 +46,8 @@ These are saved textbook-based experiment outputs, not a fresh benchmark or resu
 ## Skills covered
 
 - **Data preparation:** train/test splitting, missing-value handling, categorical encoding, feature scaling and custom transformers.
-- **Model training:** linear and polynomial regression (normal equation, least squares and gradient descent), Ridge, Lasso and Elastic Net regularization, L2-regularized SGD exercises, validation-based model checkpointing, logistic regression, SGD classification, decision trees and random forests.
-- **Evaluation:** cross-validation, regression error, training/validation RMSE learning curves, validation-based epoch selection, class probabilities and decision boundaries, confusion matrices, precision/recall, F1 and ROC AUC.
+- **Model training:** linear and polynomial regression (normal equation, least squares and gradient descent), Ridge, Lasso and Elastic Net regularization, L2-regularized SGD exercises, validation-based model checkpointing, logistic regression, SGD classification, decision tree classification and regression, tree-depth and leaf-size regularization, PCA feature rotation, and random forests.
+- **Evaluation:** cross-validation, regression error, training/validation RMSE learning curves, validation-based epoch selection, class probabilities, decision boundaries, node impurity, a synthetic moons accuracy comparison, confusion matrices, precision/recall, F1 and ROC AUC.
 - **ML workflows:** scikit-learn pipelines, hyperparameter search, error analysis and model persistence.
 
 ## Getting started
@@ -53,7 +56,7 @@ These are saved textbook-based experiment outputs, not a fresh benchmark or resu
 2. To run a notebook in Google Colab, open Colab's notebook picker, select **GitHub**, search for `rehanraja1/ML-GERON`, and choose the notebook from the `main` branch.
 3. Follow the setup cells in the notebook and run the sections in order. The notebooks specify Python 3.10+ and scikit-learn 1.6.1+; dataset downloads require an internet connection.
 
-The original Colab and Kaggle badges in the Chapter 2 and 3 notebooks lead to the author's upstream examples. The Chapter 4 Colab badge and the notebook links in this README lead to the copies in this repository.
+The original Colab and Kaggle badges in the Chapter 2 and 3 notebooks lead to the author's upstream examples. The Chapter 4 and 5 Colab badges and the notebook links in this README lead to the copies in this repository.
 
 ## Attribution
 
